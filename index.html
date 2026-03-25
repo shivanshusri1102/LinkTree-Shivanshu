@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="author" content="Shivanshu Srivastava" />
+  <meta name="description" content="Shivanshu Srivastava LinkTree Profile" />
+  <title>Shivanshu Srivastava | Links</title>
+
+  <!-- Google Font + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/fcf5d0bef4.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- ✅ Top Section -->
+    <div class="top-section">
+      <img class="avatar" src="images/1000130510.png" alt="Shivanshu Srivastava" />
+      <h1>Shivanshu Srivastava</h1>
+      <p class="subtitle">Data Analyst | Aspiring Data Scientist</p>
+    </div>
+
+    <!-- ✅ Link Grid -->
+    <div class="links">
+
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/shivanshu-srivastava1102" class="link-item" target="_blank">
+        <div class="link-text">
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </div>
+        <button class="copy-btn" onclick="event.preventDefault(); copyToClipboard('https://www.linkedin.com/in/shivanshu-srivastava1102')">
+          <!-- <i class="fa-regular fa-copy"></i> -->
+        </button>
+      </a>
+
+      <!-- GitHub -->
+      <a href="https://github.com/shivanshusri1102" class="link-item" target="_blank">
+        <div class="link-text">
+          <i class="fa-brands fa-github"></i> GitHub
+        </div>
+        <button class="copy-btn" onclick="event.preventDefault(); copyToClipboard('https://github.com/shivanshusri1102')">
+          <!-- <i class="fa-regular fa-copy"></i> -->
+        </button>
+      </a>
+
+      <!-- LeetCode -->
+      <a href="https://leetcode.com/u/shivanshusri1102/" class="link-item" target="_blank">
+        <div class="link-text">
+          <img src="https://leetcode.com/favicon.ico" alt="LeetCode" style="width:20px; height:20px; vertical-align:middle; margin-right:6px;">
+          LeetCode
+        </div>
+        <button class="copy-btn" onclick="event.preventDefault(); copyToClipboard('https://leetcode.com/u/shivanshusri1102/')">
+          <!-- <i class="fa-regular fa-copy"></i> -->
+        </button>
+      </a>
+
+
+
+      <!-- Portfolio -->
+      <a href="https://shivanshusri1102.github.io/Shivanshu-Portfolio/" class="link-item" target="_blank">
+        <div class="link-text">
+          <i class="fa-solid fa-globe"></i> Portfolio
+        </div>
+        <button class="copy-btn" onclick="event.preventDefault(); copyToClipboard('https://shivanshusri1102.github.io/Shivanshu-Portfolio/')">
+          <!-- <i class="fa-regular fa-copy"></i> -->
+        </button>
+      </a>
+
+
+      <!-- Email -->
+       <!-- <a href="mailto:srivastavashivanshu077@gmail.com" class="link-item"> -->
+      <a href="https://mail.google.com/mail/?view=cm&to=srivastavashivanshu077@gmail.com" target="_blank" class="link-item">
+        <div class="link-text">
+          <i class="fa-regular fa-envelope"></i> Email Me
+        </div>
+        <button class="copy-btn" onclick="event.stopPropagation(); copyToClipboard('srivastavashivanshu077@gmail.com')">
+
+        </button>
+      </a>
+
+      <!-- Call
+      <a href="tel:+918178344036" class="link-item">
+        <div class="link-text">
+          <i class="fa-solid fa-phone"></i> Call Me
+        </div>
+        <button class="copy-btn" onclick="event.preventDefault(); copyToClipboard('+918178344036')">
+          <i class="fa-regular fa-copy"></i>
+        </button>
+      </a> -->
+
+      <!-- WhatsApp -->
+      <a href="https://wa.me/918178344036?text=Hello%20Shivanshu%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20connect." class="link-item" target="_blank">
+        <div class="link-text">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp Me
+        </div>
+        <button class="copy-btn" onclick="event.preventDefault(); copyToClipboard('https://wa.me/918178344036')">
+          <!-- <i class="fa-regular fa-copy"></i> -->
+        </button>
+      </a>
+
+    </div>
+  </main>
+
+  <!-- ✅ Footer -->
+  <footer>
+    <p>&copy; <span id="year"></span> Shivanshu Srivastava</p>
+  </footer>
+
+  <!-- ✅ Toast Notification -->
+  <div id="toast">Copied!</div>
+
+  <!-- ✅ JavaScript -->
+  <script>
+    // Year updater
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Copy to clipboard with toast
+    function copyToClipboard(text) {
+      const cleanText = text.replace(/\s+/g, '');
+      navigator.clipboard.writeText(cleanText).then(() => {
+        const toast = document.getElementById("toast");
+        toast.textContent = "Copied!";
+        toast.classList.add("show");
+
+        setTimeout(() => {
+          toast.classList.remove("show");
+        }, 2000);
+      });
+    }
+  </script>
+
+</body>
+</html>
